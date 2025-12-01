@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porque Me Enamoré De Ti 🥰</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Marck+Script&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==================================== */
+        /* ESTILOS (CSS) MEJORADOS            */
+        /* ==================================== */
+        
+        /* Variables de Color */
+        :root {
+            --rosa-suave: #fff3f8;
+            --rosa-medio: #ffc0cb; /* Rosa pastel */
+            --rosa-fuerte: #e91e63; /* Rosa frambuesa */
+            --purpura-suave: #8e44ad;
+            --sombra-rosa: rgba(255, 105, 180, 0.6);
+            --texto-oscuro: #362837;
+        }
+
+        /* Fondo y Cuerpo de la Página */
+        body {
+            /* Patrón de corazones sutil como fondo */
+            background-color: var(--rosa-suave); 
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Cpath fill='%23ffdae5' d='M49.9,1.7C28.2-1.6,7.6,18.7,4.8,40.5c-2.3,18.2,10.1,38.8,31.4,54.7c1.3,1,3.4,1,4.7,0c21.3-15.9,33.7-36.5,31.4-54.7C92.4,18.7,71.8-1.6,49.9,1.7z'/%3E%3C/svg%3E");
+            background-size: 50px 50px;
+            
+            font-family: 'EB Garamond', serif; /* Fuente elegante y clásica */
+            color: var(--texto-oscuro); 
+            margin: 0;
+            padding: 40px 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Contenedor Principal (La "Carta") */
+        .carta-container {
+            background-color: #fff; 
+            border-radius: 25px; 
+            box-shadow: 0 20px 60px var(--sombra-rosa); /* Sombra más pronunciada y brillante */
+            padding: 50px;
+            max-width: 750px; /* Un poco más amplio para el texto */
+            width: 95%;
+            text-align: center;
+            border: 8px solid var(--rosa-medio); /* Borde suave */
+            border-image: linear-gradient(to right, var(--rosa-fuerte), var(--purpura-suave)) 1; /* Borde con gradiente sutil */
+            animation: aparecer 2s ease-out;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Título Principal */
+        h1 {
+            color: var(--rosa-fuerte); 
+            font-family: 'Marck Script', cursive; 
+            font-size: 5em; /* Título más grande */
+            margin-bottom: 35px;
+            text-shadow: 4px 4px var(--rosa-medio); /* Sombra del texto */
+            padding-bottom: 10px;
+        }
+
+        /* Saludo inicial */
+        .saludo {
+            font-size: 2em;
+            font-weight: 500;
+            color: var(--purpura-suave); 
+            margin-bottom: 30px;
+            display: inline-block;
+        }
+
+        /* Cuerpo de la Carta */
+        .cuerpo-carta {
+            text-align: justify; /* Justificado para un look más formal y bello */
+            line-height: 1.9; 
+            margin: 25px 0;
+            font-size: 1.2em; /* Texto más grande para lectura */
+        }
+        
+        /* Resaltar frases clave */
+        .cuerpo-carta strong {
+            color: var(--rosa-fuerte); 
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        /* Separador Elegante */
+        hr.separador {
+            border: none;
+            border-top: 3px double var(--rosa-medio);
+            margin: 50px 0;
+        }
+
+        /* Declaración Final con Animación de Brillo */
+        .declaracion-final {
+            margin-top: 45px;
+            font-family: 'Marck Script', cursive;
+            font-size: 3.5em; 
+            color: var(--purpura-suave);
+            animation: brillo 2s infinite alternate; /* Animación de brillo */
+        }
+
+        @keyframes brillo {
+            0% { text-shadow: 0 0 5px var(--rosa-medio); }
+            100% { text-shadow: 0 0 15px var(--rosa-fuerte), 0 0 25px var(--purpura-suave); }
+        }
+
+        /* Firma */
+        .firma {
+            margin-top: 35px;
+            font-style: italic;
+            font-size: 1.4em;
+            color: var(--rosa-fuerte);
+            font-weight: bold;
+            text-shadow: 1px 1px var(--rosa-medio);
+        }
+
+        /* Iconos de Corazón */
+        .icono-corazon {
+            font-size: 2.5em;
+            color: var(--rosa-fuerte);
+            margin: 20px 0;
+            animation: latido 1.5s infinite;
+        }
+
+        @keyframes latido {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="carta-container">
+        
+        <h1>Porque Me Enamoré De Ti</h1>
+
+        <p class="saludo">Mi amor,</p>
+        
+        <span class="icono-corazon">✨</span>
+
+        <div class="cuerpo-carta">
+            <p>Hoy te escribo porque no existe momento del día en el que tú no cruces por mi corazón. A veces me sorprendo pensando en ti sin querer, como si tu nombre caminara solo dentro de mi cabeza y encontrara cada rincón para quedarse. Eres ese pensamiento que nunca se apaga, esa luz suave que me acompaña incluso cuando todo está oscuro, esa **obsesión bonita que no duele, que no cansa, que solo me hace amarte más**. Y mientras te imagino, mientras tu recuerdo se posa en mí como un abrazo invisible, siento que mis palabras empiezan a florecer, una tras otra, porque tú eres la poesía que mi vida no sabía que le faltaba. Hoy te escribo porque mi corazón te habla todo el tiempo… y porque tú, Dulce, eres la razón por la que mis pensamientos ya no caminan solos.</p>
+
+            <hr class="separador">
+            
+            <p>Mi amor, quiero abrirte el alma y decirte por qué me enamoré de ti… no por una razón, ni por dos, sino por **miles que nacen cada día** desde que llegaste a mi vida. Desde el primer día que te seguí en Instagram, cuando empezamos a tirarnos notitas e indirectas que solo tú y yo entendíamos, supe que había algo especial. Era como si nuestras miradas escritas se buscaran sin decirlo, como si ya existiera un **hilo invisible** que nos jalaba uno al otro sin explicación. Desde ahí, Dulce, tú empezaste a vivir en mí.</p>
+
+            <p>Me enamoré de la espera antes de ser novios, esa espera larga que al principio pesaba, pero que hoy sé que fue perfecta. Cada día sin tenerte oficialmente solo hacía que te quisiera más, que te pensara más cerca, que soñara con ese momento en el que por fin íbamos a estar juntitos. Ahora, viendo todo desde aquí, siento que esa espera fue un regalo… porque **lo bueno llega despacio, suave, bonito**, y tú llegaste exactamente así.</p>
+
+            <p>Me enamoré de ti por tus **cachetitos hermosos**, esos que desde el primer momento imaginé tocarlos con una ternura que ni sabía que tenía. Tus cachetitos, mi niña, son **mi lugar favorito del mundo**, ese rincón suavecito que me recuerda que el amor también se siente tierno, cálido y seguro. Y aunque son tuyos, siento que también son míos porque yo los adoro de una manera que solo tú puedes entender.</p>
+
+            <p>Me enamoré de cómo **iluminas todo sin darte cuenta**. Tu risa se queda rebotando en mis días como música bonita que no quiero que termine. Tus ojos no solo me miran… me entienden, me abrazan, me calman sin decir una palabra. Contigo **no tengo que ser perfecto**; solo tengo que ser yo, y aun así tú me aceptas completo. Y eso, mi amor, vale más que cualquier cosa en esta vida.</p>
+
+            <p>Me enamoré de tu **dulzura**, y no hablo del nombre, hablo de ti. Eres dulzura en mis días cansados, paz en mis noches difíciles, luz cuando me siento perdido, fuerza cuando mi mundo se me hace pequeño. Eres mi calma y mi impulso, mi motivo y mi descanso. Eres **todo lo que no sabía que necesitaba**, pero que siempre soñé tener.</p>
+
+            <p>Me enamoré de tus detalles chiquitos, de tus mensajes que me calientan el corazón, de tus palabras que me abrazan aunque no estés aquí físicamente conmigo. Me enamoré de tus sueños, de la manera en la que amas, de cómo haces que el amor se sienta limpio, bonito, verdadero. Me enamoré de tu forma de cuidarme, de tu forma de sentir, de tu corazón gigante que no todos conocen… pero que yo tengo la suerte de **ver de cerquita**.</p>
+
+            <p>Me enamoré de ti porque tú eres mi **destino disfrazado de casualidad**. Porque llegaste sin ruido y aun así cambiaste todo en mí. Porque contigo entendí lo que es querer quedarse para siempre. Porque cada abrazo tuyo me cura, cada beso tuyo me acomoda el alma, cada mirada tuya me hace sentir que estoy justo donde debo estar.</p>
+
+        </div>
+
+        <hr class="separador">
+        <span class="icono-corazon">💗</span>
+
+        <p class="declaracion-final">
+            Mi cachetitos hermosos, tú eres el porqué, el cómo y el para qué de mis días. Eres mi elección, mi milagrito, mi suerte bonita. Eres lo que tanto esperé sin saberlo. Y hoy quiero que lo leas sin dudarlo, sin miedo, sin preguntas:
+        </p>
+
+        <p class="declaracion-final">
+            Te amo. Te amo tú sí sabes. Te amo porque eres exactamente lo que mi corazón siempre necesitó.
+        </p>
+        
+        <p class="firma">
+            Con todo mi amor,<br>
+            tu niño que te ama más de lo que escribe, más de lo que piensa y más de lo que cualquier palabra puede decir. 💗💗
+        </p>
+        
+    </div>
+    
+</body>
+</html>
